@@ -1,0 +1,8 @@
+{
+  "kill_switch": false,
+  "maintenance_message": "Estamos passando por uma manutenção rápida para melhorar o NYXO Expressive. Voltamos em instantes!",
+  "latest_version": "1.0.40",
+  "min_version": "1.0.0",
+  "apk_url": "https://github.com/Breno2840/nyxo-updates/releases/download/nyxo-expressive-latest/NYXO-Expressive.apk",
+  "changelog": "• Atualização do canal Material You Expressive.\n• Melhorias visuais, correções e estabilidade."
+}
