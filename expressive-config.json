@@ -1,7 +1,7 @@
 {
   "kill_switch": false,
   "maintenance_message": "Estamos passando por uma manutenção rápida para melhorar o NYXO Expressive. Voltamos em instantes!",
-  "latest_version": "1.0.44",
+  "latest_version": "1.0.46",
   "min_version": "1.0.0",
   "apk_urls": {
     "arm64-v8a": "https://github.com/Breno2840/nyxo-updates/releases/download/nyxo-expressive-latest/app-arm64-v8a-release.apk",
