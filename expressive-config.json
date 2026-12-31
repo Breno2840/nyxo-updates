@@ -4,9 +4,9 @@
   "latest_version": "1.0.43",
   "min_version": "1.0.0",
   "apk_urls": {
-    "arm64-v8a": "https://github.com/Breno2840/nyxo-updates/releases/download/nyxo-expressive-latest/NYXO-Expressive-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/Breno2840/nyxo-updates/releases/download/nyxo-expressive-latest/NYXO-Expressive-armeabi-v7a.apk",
-    "x86_64": "https://github.com/Breno2840/nyxo-updates/releases/download/nyxo-expressive-latest/NYXO-Expressive-x86_64.apk"
+    "arm64-v8a": "https://github.com/Breno2840/nyxo-updates/releases/download/nyxo-expressive-latest/app-arm64-v8a-release.apk",
+    "armeabi-v7a": "https://github.com/Breno2840/nyxo-updates/releases/download/nyxo-expressive-latest/app-armeabi-v7a-release.apk",
+    "x86_64": "https://github.com/Breno2840/nyxo-updates/releases/download/nyxo-expressive-latest/app-x86_64-release.apk"
   },
   "changelog": "• Atualização do canal Material You Expressive.\n• Melhorias visuais, correções e estabilidade."
 }
